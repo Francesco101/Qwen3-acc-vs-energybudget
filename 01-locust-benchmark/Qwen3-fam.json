@@ -1,0 +1,11 @@
+{
+    "Qwen3-fam" : [
+        {"name" : "Qwen-test-8B", "model" : "Qwen/Qwen3-VL-Embedding-8B"},
+        {"name" : "Qwen3-8B", "model" : "Qwen/Qwen3-8B"}
+    ],
+
+    "Example" : [
+        {"name" : "foo-name", "model" : "full-model-name"},
+        {"name" : "Qwen3.8" , "model" : "Qwen/Qwen3.8-27B-FP8"}
+    ]
+}

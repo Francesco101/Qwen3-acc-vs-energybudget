@@ -1,0 +1,15 @@
+{
+    "tasks_settings_file": "./task-settings.json",
+    "Qwen/Qwen3.6-35B-A3B-FP8": {
+        "tasks": [
+            "minerva_math",
+            "bbh_cot_zeroshot",
+            "gsm8k"
+        ],
+        "task-settings": [
+            "minerva_math",
+            "bbh_cot_zeroshot",
+            "gsm8k"
+        ]
+    }
+}
