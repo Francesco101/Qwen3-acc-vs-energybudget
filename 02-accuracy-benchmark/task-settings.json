@@ -16,7 +16,7 @@
         "tasks": [
             "gsm8k"
         ],
-        "limit": 25,
+        "limit": 50,
         "log_samples": true
     },
     "mmlu": {
@@ -131,7 +131,7 @@
         "tasks": [
             "minerva_math"
         ],
-        "limit": 15,
+        "limit": 20,
         "log_samples": true
     },
     "leaderboard_bbh": {
@@ -190,7 +190,7 @@
         "tasks": [
             "bbh_cot_zeroshot"
         ],
-        "limit": 15,
+        "limit": 8,
         "log_samples": true
     }
 }
